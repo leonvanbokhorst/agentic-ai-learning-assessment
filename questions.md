@@ -41,3 +41,19 @@ What wage, hiring or job-posting evidence exists for the economic value of judge
 ## 10. Strategic production under probe regimes
 
 Once an occasion becomes the assessment, how do students adapt to it — and does the adaptation preserve or degrade the construct? This is the Goodhart problem applied to probe-based assessment, and it is not addressed by provenance mechanisms.
+
+## 11. Is the residual a competence, a standing, or a capacity-in-dialogue?
+
+Under execution, does anything individually attributable remain: a competence (unmeasured), a standing conferred by institutional authority (not a capability), or a capacity displayed only in dialogue with the system (untested)? The capacity question is empirical; the standing question is conceptual. No construct currently satisfies attribution, teachability and measurability together.
+
+## 12. Does discriminating judgement under challenge transfer?
+
+Does accepting or rejecting a draft with independently checkable grounds predict the quality of standard-revision in a novel case? The relevant distinction is between rejections with checkable grounds and normative rejections; the former pass the brief's trace/probe test, the latter are testimony. No designed perturbation has been run.
+
+## 13. Can a conferred standing be an educational target?
+
+If what survives delegation is accountability or authority rather than a capability, can education aim at it at all — or can it only certify who is answerable? This is the question the brief now raises about itself and does not resolve.
+
+## 14. Does an exogenous challenge discriminate what an endogenous one cannot?
+
+The dialectical terminus (survival of criticism) is only as good as the independence of the challenge set. This run's challenge set was specified inside the production system. Would an external challenge discriminate an attribution that an internal one could not? This is a testable question about the method, not only about the case.

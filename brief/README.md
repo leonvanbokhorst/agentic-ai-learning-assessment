@@ -1,5 +1,7 @@
 # Research mission — Learning and assessment in the age of agentic AI
 
+> **Provenance note (added 2026-12-08).** This mission was drafted in dialogue with an external conversational AI (GPT-6.2). The AI drafted the text, proposed the initial literature and contributed to the organising question and several epistemic constraints; the human owner challenged, redirected and authorised them. The mission is therefore a **co-produced standard**, not the owner's unassisted specification. See `reflexive/methodological-account.md` §7A for the consequences.
+
 **Repository:** `agentic-ai-learning-assessment`
 
 ## Purpose

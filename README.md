@@ -24,12 +24,17 @@ A research mini-base on the implications of increasingly autonomous AI systems f
 - **[Researcher memo](research/researcher/memo.md)** and **[response](research/researcher/response.md)** — the evidence-grounded account and its reply to the adversarial critique.
 - **[Adversarial memo](research/adversarial/memo.md)** and **[rebuttal](research/adversarial/rebuttal.md)** — the independent counterevidence and premise challenge, and its reply.
 - **[Synthesis](research/synthesis/synthesis.md)**, **[change log](research/synthesis/change-log.md)** and **[errata](research/synthesis/ERRATA.md)** — how the two trajectories were reconciled, how the exchange changed the findings, and the corrections made after review.
+- **[Adversarial revision 01](research/adversarial/revision-01.md)**, **[Researcher revision 01](research/researcher/revision-01.md)** and **[Synthesis revision 01](research/synthesis/revision-01.md)** — the co-drafting challenge to the standards-authorship claim, the response, the revised position and the second change log.
+- **[Second change log](research/synthesis/change-log-02.md)** — what the co-drafting revision changed.
 
-## Independent review
+## Observation and review
 
-- **[Observer review 1](observer/review-01.md)** — the independent critique of the synthesis (19 findings, 3 critical).
+- **[Observer review 1](observer/review-01.md)** — the critique of the synthesis (19 findings, 3 critical).
 - **[Observer review 2](observer/review-02.md)** — the review of the revised brief (major revision, bounded).
 - **[Observer review 3](observer/review-03.md)** — final verification of the revised brief (accept with minor revisions).
+- **[Observer review 4](observer/review-04.md)** — review of the co-drafting revision (accept with revisions; the replacement construct is not evidenced).
+
+The Observer was separately instantiated but briefed from inside the same production system; its independence is bounded, and the reflexive account says so.
 
 ## Reflexive account
 
