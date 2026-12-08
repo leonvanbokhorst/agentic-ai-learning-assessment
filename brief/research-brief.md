@@ -233,7 +233,7 @@ Labels: **established** (converging independent evidence), **emerging** (some ev
 
 | Claim | Status | Key sources | What would change it |
 |---|---|---|---|
-| Assistance raises measured task performance | Established | Bastani 2025; Bassner 2026; Bergh 2026 | A multi-site trial with null performance effects |
+| Assistance raises measured task performance | Established (direction) | Bastani 2025; Bassner 2026; Kestin 2025; Bergh 2026 (preprint, consistent) | A multi-site trial with null performance effects |
 | Unassisted performance after unscaffolded short-exposure practice can fall below control | Emerging | Bastani 2025 (≈0.2 SD); Shen & Tamkin 2026 (d = 0.738) | A delayed, difficulty-matched far-transfer study |
 | A scaffolded tutor can raise performance without a detectable learning increment | Emerging | Bassner 2026 | An equivalence-tested, adequately powered replication |
 | Structured tutoring can produce AI-independent gains | Emerging | Kestin 2025; De Simone 2025 (0.134 SD after IPW) | Replication outside the original settings |
