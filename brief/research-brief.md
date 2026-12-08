@@ -44,7 +44,7 @@ Claims in this section carry their status in the appendix table. In the prose, *
 
 The most secure finding in the area is that assistance raises measured performance. Bastani et al. (2025) randomised nearly a thousand high-school students across roughly fifty classes in Turkey, at classroom level. On assisted practice problems, the unrestricted chatbot arm scored 0.137 above control — a 48 per cent relative gain over a control mean of 0.284 — and the guarded tutor arm 0.361, or 127 per cent. Bassner et al. (2026) found the same in a TUM introductory programming course: exercise scores of 71.8, 57.5 and 29.9 per cent for unrestricted ChatGPT, a hint-based tutor and a no-AI control respectively, with a large group effect (η²g = .179). Bergh et al. (2026) found assisted students scoring 89 versus 69 per cent on coding. Whatever else is contested, the performance effect is not.
 
-### 2.2 The deficit is small, narrow, and design-specific
+### 2.2 The deficit is real, narrow, and design-specific
 
 The finding that travels as "AI harms learning" is narrower than its reputation. In Bastani et al., when access was withdrawn, the unrestricted arm scored 0.054 *below* control on an unassisted, incentivised exam (SE 0.022) — against a control mean of 0.321 and a standard deviation of 0.277, roughly 0.2 SD. The guarded tutor arm was statistically indistinguishable from control (−0.004). The widely quoted "17 per cent" is a relative framing of a small absolute difference; it should be reported with the SD.
 
