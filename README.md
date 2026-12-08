@@ -1,5 +1,3 @@
-# agentic-ai-learning-assessment
-
 A research mini-base on the implications of increasingly autonomous AI systems for learning, competence development and assessment in higher IT education, with particular relevance to master's-level education.
 
 ## Primary deliverable
