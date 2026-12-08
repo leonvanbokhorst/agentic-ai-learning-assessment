@@ -1,14 +1,39 @@
 # agentic-ai-learning-assessment
 
-A research mini-base investigating the implications of increasingly autonomous AI systems for learning, competence development and assessment in higher IT education, with particular relevance to master's-level education.
+A research mini-base on the implications of increasingly autonomous AI systems for learning, competence development and assessment in higher IT education, with particular relevance to master's-level education.
 
-## Orientation
+## Primary deliverable
 
-- **Mission:** [`brief/README.md`](brief/README.md) — the research direction, initial literature, deliverables and integrity constraints.
-- **Candidate research questions:** the repository's issues. Each issue is a self-contained research brief covering the question, why it matters to the mission, working scope, exclusions, starting literatures, tensions, and what a useful answer would contain.
+- **[Research brief](brief/research-brief.md)** — *Attributing competence in a human–AI system: what can still be inferred, on what terms, and what changes when the system stops assisting.* The argument, the evidence, the competing explanations, the economic face, the implications for master's IT education, the open questions, and the reflexive note.
 
-## Working convention
+## Foundations
 
-The issues are the durable artefacts. They are not a queue, and they are not a workflow. The research owner selects which questions are worth attention by applying the `selected` label, or by naming an issue directly; anything deliberately set aside may be marked `parked`. Authorisation to begin research is the owner's, and a direct instruction is sufficient.
+- **[Mission](brief/README.md)** — the research direction, initial literature, deliverables and integrity constraints.
+- **[Claims register](claims.md)** — the substantive claims, their evidential status, and what would change them.
+- **[Open questions](questions.md)** — the genuinely open questions and the studies that would begin to answer them.
 
-The initial deliverable named in the mission — a 3,000–5,000 word research brief with independent Observer review — follows once the owner has chosen where to spend attention.
+## Evidence base
+
+- **[Source records](sources/SOURCES.md)** — what was read, where, in what form, with what access status, and with what evidential weight.
+- **[Verification pass 1](sources/verification.md)** — bibliographic and methodological verification of the eight initial sources.
+- **[Verification pass 2](sources/verification-2.md)** — verification of the sources added by the research trajectories, including an erratum to pass 1.
+
+## Research trajectory
+
+- **[Shared framing for research agents](research/BRIEF-FOR-AGENTS.md)** — the question, the epistemic rules and the anchor studies.
+- **[Researcher memo](research/researcher/memo.md)** and **[response](research/researcher/response.md)** — the evidence-grounded account and its reply to the adversarial critique.
+- **[Adversarial memo](research/adversarial/memo.md)** and **[rebuttal](research/adversarial/rebuttal.md)** — the independent counterevidence and premise challenge, and its reply.
+- **[Synthesis](research/synthesis/synthesis.md)**, **[change log](research/synthesis/change-log.md)** and **[errata](research/synthesis/ERRATA.md)** — how the two trajectories were reconciled, how the exchange changed the findings, and the corrections made after review.
+
+## Independent review
+
+- **[Observer review 1](observer/review-01.md)** — the independent critique of the synthesis (19 findings, 3 critical).
+- **[Observer review 2](observer/review-02.md)** — the review of the revised brief.
+
+## Reflexive account
+
+- **[Methodological account](reflexive/methodological-account.md)** — the division of intellectual labour, the human and agent contributions, source verification, the errors and corrections, and what can and cannot be inferred about the owner's competence from the artefact and its provenance.
+
+## Backlog
+
+The repository's issues (#1–#17) are the candidate-question landscape. Issue #1 is the organising question the brief addresses; the remaining issues are a research backlog, not a queue. Selection is the research owner's: the `selected` and `parked` labels are the only workflow signals, and a direct instruction is sufficient authority to proceed.
