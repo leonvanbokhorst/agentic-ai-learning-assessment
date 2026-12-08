@@ -28,7 +28,8 @@ A research mini-base on the implications of increasingly autonomous AI systems f
 ## Independent review
 
 - **[Observer review 1](observer/review-01.md)** — the independent critique of the synthesis (19 findings, 3 critical).
-- **[Observer review 2](observer/review-02.md)** — the review of the revised brief.
+- **[Observer review 2](observer/review-02.md)** — the review of the revised brief (major revision, bounded).
+- **[Observer review 3](observer/review-03.md)** — final verification of the revised brief (accept with minor revisions).
 
 ## Reflexive account
 

@@ -100,7 +100,7 @@ The honest conclusion from this section is negative: neither "AI harms learning"
 
 ## 4. Validity and the counterfactual
 
-Kane's interpretive argument runs from performance to score (scoring), from score to a universe of similar tasks (generalisation), from that universe to the target attribute (extrapolation), and from the attribute to a decision (implication). The four-link formulation is the standard elaboration of Kane's argument; the 2013 article's body was not accessible here, so the chain is attributed to the framework as standardly stated, not quoted from the paper. Applied to "this person is competent", the chain requires an assumption that is rarely written down: **that the performance was caused by the person's own cognitive activity**. Conventionally the assumption is so secure as to be invisible. The treatment of cheating is the tell: it is classified as construct-irrelevant variance, score variance "not from knowledge of the underlying construct" (Impara & Foster, 2004, p. 92). Undetected co-production is that failure generalised from exception to default.
+Kane's interpretive argument runs from performance to score (scoring), from score to a universe of similar tasks (generalisation), from that universe to the target attribute (extrapolation), and from the attribute to a decision (implication). The four-link formulation is the standard elaboration of Kane's argument; the 2013 article's body was not accessible here, so the chain is attributed to the framework as standardly stated, not quoted from the paper. Applied to "this person is competent", the chain requires an assumption that is rarely written down: **that the performance was caused by the person's own cognitive activity**. Conventionally the assumption is so secure as to be invisible. The treatment of cheating is the tell: it is classified as construct-irrelevant variance — score variance that does not come from the construct the test is meant to measure. Undetected co-production is that failure generalised from exception to default.
 
 The consequences along the chain are uneven.
 
@@ -256,7 +256,6 @@ Labels: **established** (converging independent evidence), **emerging** (some ev
 
 **Validity and measurement**
 
-- Impara, J. C., & Foster, D. (2004). Content-related validity evidence in test development. In S. M. Downing & T. M. Haladyna (Eds.), *Handbook of Test Development* (ch. 5). **[cited via the research trajectory]**
 - Kane, M. T. (2006). Content-related validity evidence in test development. In Downing & Haladyna (Eds.), *Handbook of Test Development*. **[read]**
 - Kane, M. T. (2013). Validating the interpretations and uses of test scores. *Journal of Educational Measurement*, 50(1), 1–73. **[abstract]**
 - Messick, S. (1989). Validity. In R. L. Linn (Ed.), *Educational Measurement* (3rd ed.). **[cited]**
