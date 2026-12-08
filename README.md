@@ -41,6 +41,14 @@ The Observer was separately instantiated but briefed from inside the same produc
 
 - **[Methodological account](reflexive/methodological-account.md)** — the division of intellectual labour, the human and agent contributions, source verification, the errors and corrections, and what can and cannot be inferred about the owner's competence from the artefact and its provenance.
 
+## Status
+
+The initial research mission is complete: the brief, evidence base, separate reviews and reflexive account are in place. Issues #2–#17 remain an unauthorised research backlog; no further trajectories are active.
+
+## Note on the brief's length
+
+The mission asks for approximately 3,000–5,000 words. The brief runs to about 9,400 words including the claims appendix and bibliography, because the mandated faces — the validity chain, the competing explanations, the economic question, the contested disagreements and the four-way evidence labels — do not fit within 5,000 without dropping one. The Observer's view was that no route to 5,000 exists that does not remove mandated content, and the research owner asked not to be constrained by the limit. A 5,000-word cut is a straightforward editorial task if required.
+
 ## Backlog
 
 The repository's issues (#1–#17) are the candidate-question landscape. Issue #1 is the organising question the brief addresses; the remaining issues are a research backlog, not a queue. Selection is the research owner's: the `selected` and `parked` labels are the only workflow signals, and a direct instruction is sufficient authority to proceed.
