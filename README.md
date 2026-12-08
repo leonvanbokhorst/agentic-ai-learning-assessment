@@ -33,6 +33,7 @@ A research mini-base on the implications of increasingly autonomous AI systems f
 - **[Observer review 2](observer/review-02.md)** — the review of the revised brief (major revision, bounded).
 - **[Observer review 3](observer/review-03.md)** — final verification of the revised brief (accept with minor revisions).
 - **[Observer review 4](observer/review-04.md)** — review of the co-drafting revision (accept with revisions; the replacement construct is not evidenced).
+- **[Observer review 5](observer/review-05.md)** — final verification of the revised brief and reflexive account (accept with minor revisions).
 
 The Observer was separately instantiated but briefed from inside the same production system; its independence is bounded, and the reflexive account says so.
 
