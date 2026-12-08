@@ -52,3 +52,7 @@ The mission asks for approximately 3,000–5,000 words. The brief runs to about 
 ## Backlog
 
 The repository's issues (#1–#17) are the candidate-question landscape. Issue #1 is the organising question the brief addresses; the remaining issues are a research backlog, not a queue. Selection is the research owner's: the `selected` and `parked` labels are the only workflow signals, and a direct instruction is sufficient authority to proceed.
+
+## License
+
+Released under the [MIT License](LICENSE). The licence covers the repository's own text and code. Quoted material remains under the rights of its original sources and is used here for scholarly citation and criticism.
